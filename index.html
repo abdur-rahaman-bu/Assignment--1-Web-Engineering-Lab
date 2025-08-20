@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UNIVERSITY OF BARISHAL - CSE</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/logo.png">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    /* Navbar Links */
+    .navbar-nav .nav-link {
+      color: black;
+      padding: 6px 12px;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+      font-weight: 500;
+    }
+    .navbar-nav .nav-link:hover {
+      background-color: rgb(56, 56, 233);
+      color: white;
+      box-shadow: 0 4px 8px rgba(56, 56, 233, 0.4);
+    }
+
+    /* Hero */
+    .hero {
+      height: 90vh;
+      width: 100%;
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+    }
+    .hero img {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1;
+    }
+    .hero .overlay {
+      background: rgba(0, 0, 0, 0.5);
+      padding: 20px;
+      border-radius: 12px;
+    }
+
+    /* Footer */
+    footer {
+      background: #002147;
+      color: white;
+      padding: 40px 20px;
+    }
+    footer h5 {
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+    footer a {
+      color: #f4b400;
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+    .social-links a {
+      font-size: 20px;
+      margin-right: 12px;
+      color: white;
+      transition: color 0.3s ease;
+    }
+    .social-links a:hover {
+      color: #f4b400;
+    }
+    .faculty-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .faculty-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  }
+  .faculty-img {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .faculty-card:hover .faculty-img {
+    transform: scale(1.1);
+    box-shadow: 0px 4px 15px rgba(13,110,253,0.4);
+  }
+  .faculty-card, .officer-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .faculty-card:hover, .officer-card:hover {
+      transform: translateY(-10px) scale(1.03);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body class="bg-white">
+
+  <!-- Bootstrap Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Header -->
+  <div class="d-flex flex-column flex-md-row justify-content-between align-items-center bg-primary p-3">
+    <a class="navbar-brand d-flex align-items-center mb-2 mb-md-0 text-white" href="#">
+      <img src="images/logo.png" alt="Logo" width="40" height="40" class="me-2 rounded-circle" />
+      <span class="fw-bold fs-5">UNIVERSITY OF BARISHAL</span>
+    </a>
+    <a class="navbar-brand d-flex align-items-center mb-2 mb-md-0 text-white" href="#">
+      <img src="images/cselogo.png" alt="CSE Logo" width="30" height="30" class="me-2 rounded-circle" />
+      <div class="fw-bold">Department of Computer Science & Engineering</div>
+    </a>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm sticky-top py-3">
+    <div class="container">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+              data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" 
+              aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+
+          <li class="nav-item"><a class="nav-link fw-semibold" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold" href="studentLogin.html">Student Login</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold" href="about.html">About</a></li>
+
+          <!-- People -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle fw-semibold" href="#" id="peopleDropdown" role="button" data-bs-toggle="dropdown">People</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="faculty.html">Faculty</a></li>
+              <li><a class="dropdown-item" href="staff.html">Staff</a></li>
+              <li><a class="dropdown-item" href="students.html">Students</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item"><a class="nav-link fw-semibold" href="research.html">Research</a></li>
+
+        <!-- Publications Dropdown -->
+        <div class="dropdown">
+            <button class="btn btn-primary dropdown-toggle" type="button" id="publicationsDropdown" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                Publications
+            </button>
+            <ul class="dropdown-menu" aria-labelledby="publicationsDropdown">
+                <li><a class="dropdown-item" href="#">Articles</a></li>
+                <li><a class="dropdown-item" href="#">Books</a></li>
+                <li><a class="dropdown-item" href="#">Book Chapter</a></li>
+                <li><a class="dropdown-item" href="#">Conferences</a></li>
+                <li><a class="dropdown-item" href="#">Publications</a></li>
+                <li><a class="dropdown-item" href="#">Monograph</a></li>
+                <li><a class="dropdown-item" href="#">Workshop</a></li>
+            </ul>
+        </div>
+
+          <li class="nav-item"><a class="nav-link fw-semibold" href="curriculum.html">Curriculum</a></li>
+          <li class="nav-item"><a class="nav-link rounded px-3" href="seminar.html">Seminar/Workshop</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold" href="citizens.html">Citizens Charter</a></li>
+
+          <!-- Notices -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle fw-semibold" href="#" id="noticeDropdown" role="button" data-bs-toggle="dropdown">Notice</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">General Notice</a></li>
+              <li><a class="dropdown-item" href="#">Exam Notice</a></li>
+              <li><a class="dropdown-item" href="#">Event Notice</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item"><a class="nav-link fw-semibold" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- Hero Section -->
+  <div class="hero">
+    <img src="images/buphoto.png" alt="Campus">
+    <div class="overlay">
+      <h1 class="fw-bold display-5">Department of Computer Science & Engineering</h1>
+      <p class="lead">Empowering knowledge, shaping the future</p>
+      <a href="#about" class="btn btn-primary btn-lg mt-3">Learn More</a>
+    </div>
+  </div>
+
+ <!-- Faculty Section -->
+<section id="faculty" class="py-5 bg-light">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Faculty Members</h2>
+        <p class="text-muted">Meet our respected faculty of the Department of CSE, University of Barishal</p>
+      </div>
+  
+      <div class="row g-4">
+  
+        <!-- Dr. Rahat Hossain Faisal -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card faculty-card shadow-sm border-0 h-100 text-center p-3">
+            <img src="images/rahat.png" class="rounded-circle mx-auto mt-3 faculty-img" alt="Dr. Rahat Hossain Faisal" width="120" height="120">
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Dr. Rahat Hossain Faisal</h5>
+              <p class="card-text text-muted mb-1">Associate Professor & Chairman</p>
+              <p>
+                <i class="bi bi-telephone-fill text-primary"></i> +8801733977761 <br>
+                <i class="bi bi-envelope-fill text-danger"></i> <a href="mailto:rhfaisal@gmail.com" class="text-decoration-none">rhfaisal@gmail.com</a><br>
+                <i class="bi bi-envelope-fill text-success"></i> <a href="mailto:rhfaisal@bu.ac.bd" class="text-decoration-none">rhfaisal@bu.ac.bd</a>
+              </p>
+            </div>
+          </div>
+        </div>
+  
+        <!-- Dr. Md Manjur Ahmed -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card faculty-card shadow-sm border-0 h-100 text-center p-3">
+            <img src="images/monju.png" class="rounded-circle mx-auto mt-3 faculty-img" alt="Dr. Rahat Hossain Faisal" width="120" height="120">
+
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Dr. Md Manjur Ahmed</h5>
+              <p class="card-text text-muted mb-1">Associate Professor</p>
+              <p>
+                <i class="bi bi-telephone-fill text-primary"></i> 01851924944 <br>
+                <i class="bi bi-envelope-fill text-danger"></i> <a href="mailto:mmahmed@bu.ac.bd">mmahmed@bu.ac.bd</a><br>
+                <i class="bi bi-envelope-fill text-success"></i> <a href="mailto:manjur_39@yahoo.com">manjur_39@yahoo.com</a>
+              </p>
+            </div>
+          </div>
+        </div>
+  
+        <!-- Md Samsuddoha -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card faculty-card shadow-sm border-0 h-100 text-center p-3">
+            <img src="images/doha.png" class="rounded-circle mx-auto mt-3 faculty-img" alt="Dr. Rahat Hossain Faisal" width="120" height="120">
+
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Md Samsuddoha</h5>
+              <p class="card-text text-muted mb-1">Assistant Professor</p>
+              <p>
+                <i class="bi bi-telephone-fill text-primary"></i> +8801737-349075 <br>
+                <i class="bi bi-envelope-fill text-danger"></i> <a href="mailto:sams.csebu@gmail.com">sams.csebu@gmail.com</a><br>
+                <i class="bi bi-envelope-fill text-success"></i> <a href="mailto:msamsuddoha@bu.ac.bd">msamsuddoha@bu.ac.bd</a>
+              </p>
+            </div>
+          </div>
+        </div>
+  
+        <!-- Dr. Tania Islam -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card faculty-card shadow-sm border-0 h-100 text-center p-3">
+            <img src="images/tania.png" class="rounded-circle mx-auto mt-3 faculty-img" alt="Dr. Rahat Hossain Faisal" width="120" height="120">
+
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Dr. Tania Islam</h5>
+              <p class="card-text text-muted mb-1">Assistant Professor</p>
+              <p>
+                <i class="bi bi-telephone-fill text-primary"></i> 01059505136 <br>
+                <i class="bi bi-envelope-fill text-danger"></i> <a href="mailto:tania.bd.09@gmail.com">tania.bd.09@gmail.com</a>
+              </p>
+            </div>
+          </div>
+        </div>
+  
+        <!-- Md. Rashid Al Asif -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card faculty-card shadow-sm border-0 h-100 text-center p-3">
+            <img src="images/asif.png" class="rounded-circle mx-auto mt-3 faculty-img" alt="Dr. Rahat Hossain Faisal" width="120" height="120">
+
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Md. Rashid Al Asif</h5>
+              <p class="card-text text-muted mb-1">Assistant Professor</p>
+              <p>
+                <i class="bi bi-telephone-fill text-primary"></i> 01734528367 <br>
+                <i class="bi bi-envelope-fill text-danger"></i> <a href="mailto:mraasif@bu.ac.bd">mraasif@bu.ac.bd</a><br>
+                <i class="bi bi-envelope-fill text-success"></i> <a href="mailto:rashid.al.asif@gmail.com">rashid.al.asif@gmail.com</a>
+              </p>
+            </div>
+          </div>
+        </div>
+  
+        <!-- Md Mahbub E Noor -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card faculty-card shadow-sm border-0 h-100 text-center p-3">
+            <img src="images/mahbub.png" class="rounded-circle mx-auto mt-3 faculty-img" alt="Dr. Rahat Hossain Faisal" width="120" height="120">
+
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Md Mahbub E Noor</h5>
+              <p class="card-text text-muted mb-1">Assistant Professor</p>
+              <p>
+                <i class="bi bi-telephone-fill text-primary"></i> +8801734094560 <br>
+                <i class="bi bi-envelope-fill text-danger"></i> <a href="mailto:mahbub0601001@gmail.com">mahbub0601001@gmail.com</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Officers Section -->
+  <section id="officers" class="py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Officers</h2>
+        <p class="text-muted">Administrative staff of the Department of CSE, University of Barishal</p>
+      </div>
+  
+      <div class="row g-4">
+  
+        <!-- Farjana Yesmin -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card officer-card shadow-sm border-0 h-100 text-center p-3">
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Farjana Yesmin</h5>
+              <p class="card-text text-muted mb-1">Section Officer</p>
+              <p>
+                <i class="bi bi-telephone-fill text-primary"></i> 01783917785 <br>
+                <i class="bi bi-envelope-fill text-danger"></i> <a href="mailto:yesminfarjana61@gmail.com">yesminfarjana61@gmail.com</a>
+              </p>
+            </div>
+          </div>
+        </div>
+  
+        <!-- Abu Rayhan -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card officer-card shadow-sm border-0 h-100 text-center p-3">
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Abu Rayhan</h5>
+              <p class="card-text text-muted mb-1">Junior Instrument Engineer</p>
+              <p>
+                <i class="bi bi-telephone-fill text-primary"></i> 01771451204 <br>
+                <i class="bi bi-envelope-fill text-danger"></i> <a href="mailto:abu83170@gmail.com">abu83170@gmail.com</a>
+              </p>
+            </div>
+          </div>
+        </div>
+  
+      </div>
+    </div>
+  </section>
+  
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-md-4">
+          <h5>University of Barishal</h5>
+          <p>Kornokathi, Barishal-8254, Bangladesh</p>
+          <p><strong>Phone:</strong> 0431-2177771-77</p>
+          <p><strong>Email:</strong> registrar@bu.ac.bd</p>
+          <p><strong>Fax:</strong> 09032-56270</p>
+        </div>
+        <div class="col-md-4">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="about.html">About</a></li>
+            <li><a href="faculty.html">Faculty</a></li>
+            <li><a href="research.html">Research</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h5>Follow Us</h5>
+          <div class="social-links">
+            <a href="https://facebook.com" target="_blank"><i class="bi bi-facebook"></i></a>
+            <a href="https://twitter.com" target="_blank"><i class="bi bi-twitter"></i></a>
+            <a href="https://linkedin.com" target="_blank"><i class="bi bi-linkedin"></i></a>
+            <a href="https://youtube.com" target="_blank"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+      <hr class="mt-4" />
+      <p class="text-center mb-0">&copy; 2025 University of Barishal | Department of CSE</p>
+    </div>
+  </footer>
+
+</body>
+</html>
