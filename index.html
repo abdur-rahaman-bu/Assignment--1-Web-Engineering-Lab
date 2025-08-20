@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -23,6 +24,7 @@
       transition: all 0.3s ease;
       font-weight: 500;
     }
+
     .navbar-nav .nav-link:hover {
       background-color: rgb(56, 56, 233);
       color: white;
@@ -40,14 +42,17 @@
       text-align: center;
       color: white;
     }
+
     .hero img {
       position: absolute;
-      top: 0; left: 0;
+      top: 0;
+      left: 0;
       width: 100%;
       height: 100%;
       object-fit: cover;
       z-index: -1;
     }
+
     .hero .overlay {
       background: rgba(0, 0, 0, 0.5);
       padding: 20px;
@@ -60,49 +65,63 @@
       color: white;
       padding: 40px 20px;
     }
+
     footer h5 {
       font-weight: bold;
       margin-bottom: 15px;
     }
+
     footer a {
       color: #f4b400;
       text-decoration: none;
     }
+
     footer a:hover {
       text-decoration: underline;
     }
+
     .social-links a {
       font-size: 20px;
       margin-right: 12px;
       color: white;
       transition: color 0.3s ease;
     }
+
     .social-links a:hover {
       color: #f4b400;
     }
+
     .faculty-card {
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-  }
-  .faculty-card:hover {
-    transform: translateY(-10px) scale(1.03);
-    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
-  }
-  .faculty-img {
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-  }
-  .faculty-card:hover .faculty-img {
-    transform: scale(1.1);
-    box-shadow: 0px 4px 15px rgba(13,110,253,0.4);
-  }
-  .faculty-card, .officer-card {
       transition: transform 0.3s ease, box-shadow 0.3s ease;
     }
-    .faculty-card:hover, .officer-card:hover {
+
+    .faculty-card:hover {
       transform: translateY(-10px) scale(1.03);
-      box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    }
+
+    .faculty-img {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .faculty-card:hover .faculty-img {
+      transform: scale(1.1);
+      box-shadow: 0px 4px 15px rgba(13, 110, 253, 0.4);
+    }
+
+    .faculty-card,
+    .officer-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .faculty-card:hover,
+    .officer-card:hover {
+      transform: translateY(-10px) scale(1.03);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
     }
   </style>
 </head>
+
 <body class="bg-white">
 
   <!-- Bootstrap Bundle -->
@@ -123,9 +142,8 @@
   <!-- Navbar -->
   <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm sticky-top py-3">
     <div class="container">
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
-              data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" 
-              aria-label="Toggle navigation">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
 
@@ -138,31 +156,33 @@
 
           <!-- People -->
           <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle fw-semibold" href="#" id="peopleDropdown" role="button" data-bs-toggle="dropdown">People</a>
+            <a class="nav-link dropdown-toggle fw-semibold" href="#" id="peopleDropdown" role="button"
+              data-bs-toggle="dropdown">People</a>
             <ul class="dropdown-menu">
-              <li><a class="dropdown-item" href="faculty.html">Faculty</a></li>
-              <li><a class="dropdown-item" href="staff.html">Staff</a></li>
-              <li><a class="dropdown-item" href="students.html">Students</a></li>
+              <li><a class="dropdown-item" href="#">Faculty</a></li>
+              <li><a class="dropdown-item" href="#">Staff</a></li>
+              <li><a class="dropdown-item" href="#">Students</a></li>
             </ul>
           </li>
 
           <li class="nav-item"><a class="nav-link fw-semibold" href="research.html">Research</a></li>
-          
 
 
-        <!-- Publications -->
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle fw-semibold" href="#" id="pubDropdown" role="button" data-bs-toggle="dropdown">Publications</a>
-          <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="#">Articles</a></li>
-            <li><a class="dropdown-item" href="#">Books</a></li>
-            <li><a class="dropdown-item" href="#">Book Chapter</a></li>
-            <li><a class="dropdown-item" href="#">Conferences</a></li>
-            <li><a class="dropdown-item" href="#">Publications</a></li>
-            <li><a class="dropdown-item" href="#">Monograph</a></li>
-            <li><a class="dropdown-item" href="#">Workshop</a></li>
-          </ul>
-        </li>
+
+          <!-- Publications -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle fw-semibold" href="#" id="pubDropdown" role="button"
+              data-bs-toggle="dropdown">Publications</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Articles</a></li>
+              <li><a class="dropdown-item" href="#">Books</a></li>
+              <li><a class="dropdown-item" href="#">Book Chapter</a></li>
+              <li><a class="dropdown-item" href="#">Conferences</a></li>
+              <li><a class="dropdown-item" href="#">Publications</a></li>
+              <li><a class="dropdown-item" href="#">Monograph</a></li>
+              <li><a class="dropdown-item" href="#">Workshop</a></li>
+            </ul>
+          </li>
 
           <li class="nav-item"><a class="nav-link fw-semibold" href="curriculum.html">Curriculum</a></li>
           <li class="nav-item"><a class="nav-link rounded px-3" href="seminar.html">Seminar/Workshop</a></li>
@@ -170,16 +190,17 @@
 
           <!-- Notices -->
           <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle fw-semibold" href="#" id="noticeDropdown" role="button" data-bs-toggle="dropdown">Notice</a>
+            <a class="nav-link dropdown-toggle fw-semibold" href="#" id="noticeDropdown" role="button"
+              data-bs-toggle="dropdown">Notice</a>
             <ul class="dropdown-menu">
               <li><a class="dropdown-item" href="#">Admission</a></li>
-                <li><a class="dropdown-item" href="#">NOC</a></li>
-                <li><a class="dropdown-item" href="#">Office Notice</a></li>
-                <li><a class="dropdown-item" href="#">Office Order</a></li>
-                <li><a class="dropdown-item" href="#">Student</a></li>
-                <li><a class="dropdown-item" href="#">Teacher</a></li>
-                <li><a class="dropdown-item" href="#">Tender</a></li>
-                <li><a class="dropdown-item" href="#">TransPort</a></li>
+              <li><a class="dropdown-item" href="#">NOC</a></li>
+              <li><a class="dropdown-item" href="#">Office Notice</a></li>
+              <li><a class="dropdown-item" href="#">Office Order</a></li>
+              <li><a class="dropdown-item" href="#">Student</a></li>
+              <li><a class="dropdown-item" href="#">Teacher</a></li>
+              <li><a class="dropdown-item" href="#">Tender</a></li>
+              <li><a class="dropdown-item" href="#">TransPort</a></li>
             </ul>
           </li>
 
@@ -198,110 +219,126 @@
     </div>
   </div>
 
- <!-- Faculty Section -->
-<section id="faculty" class="py-5 bg-light">
+  <!-- Faculty Section -->
+  <section id="faculty" class="py-5 bg-light">
     <div class="container">
       <div class="text-center mb-5">
         <h2 class="fw-bold">Faculty Members</h2>
         <p class="text-muted">Meet our respected faculty of the Department of CSE, University of Barishal</p>
       </div>
-  
+
       <div class="row g-4">
-  
+
         <!-- Dr. Rahat Hossain Faisal -->
         <div class="col-md-6 col-lg-4">
           <div class="card faculty-card shadow-sm border-0 h-100 text-center p-3">
-            <img src="images/rahat.png" class="rounded-circle mx-auto mt-3 faculty-img" alt="Dr. Rahat Hossain Faisal" width="120" height="120">
+            <img src="images/rahat.png" class="rounded-circle mx-auto mt-3 faculty-img" alt="Dr. Rahat Hossain Faisal"
+              width="120" height="120">
             <div class="card-body">
               <h5 class="card-title fw-bold">Dr. Rahat Hossain Faisal</h5>
               <p class="card-text text-muted mb-1">Associate Professor & Chairman</p>
               <p>
                 <i class="bi bi-telephone-fill text-primary"></i> +8801733977761 <br>
-                <i class="bi bi-envelope-fill text-danger"></i> <a href="mailto:rhfaisal@gmail.com" class="text-decoration-none">rhfaisal@gmail.com</a><br>
-                <i class="bi bi-envelope-fill text-success"></i> <a href="mailto:rhfaisal@bu.ac.bd" class="text-decoration-none">rhfaisal@bu.ac.bd</a>
+                <i class="bi bi-envelope-fill text-danger"></i> <a href="mailto:rhfaisal@gmail.com"
+                  class="text-decoration-none">rhfaisal@gmail.com</a><br>
+                <i class="bi bi-envelope-fill text-success"></i> <a href="mailto:rhfaisal@bu.ac.bd"
+                  class="text-decoration-none">rhfaisal@bu.ac.bd</a>
               </p>
             </div>
           </div>
         </div>
-  
+
         <!-- Dr. Md Manjur Ahmed -->
         <div class="col-md-6 col-lg-4">
           <div class="card faculty-card shadow-sm border-0 h-100 text-center p-3">
-            <img src="images/monju.png" class="rounded-circle mx-auto mt-3 faculty-img" alt="Dr. Rahat Hossain Faisal" width="120" height="120">
+            <img src="images/monju.png" class="rounded-circle mx-auto mt-3 faculty-img" alt="Dr. Rahat Hossain Faisal"
+              width="120" height="120">
 
             <div class="card-body">
               <h5 class="card-title fw-bold">Dr. Md Manjur Ahmed</h5>
               <p class="card-text text-muted mb-1">Associate Professor</p>
               <p>
                 <i class="bi bi-telephone-fill text-primary"></i> 01851924944 <br>
-                <i class="bi bi-envelope-fill text-danger"></i> <a href="mailto:mmahmed@bu.ac.bd">mmahmed@bu.ac.bd</a><br>
-                <i class="bi bi-envelope-fill text-success"></i> <a href="mailto:manjur_39@yahoo.com">manjur_39@yahoo.com</a>
+                <i class="bi bi-envelope-fill text-danger"></i> <a
+                  href="mailto:mmahmed@bu.ac.bd">mmahmed@bu.ac.bd</a><br>
+                <i class="bi bi-envelope-fill text-success"></i> <a
+                  href="mailto:manjur_39@yahoo.com">manjur_39@yahoo.com</a>
               </p>
             </div>
           </div>
         </div>
-  
+
         <!-- Md Samsuddoha -->
         <div class="col-md-6 col-lg-4">
           <div class="card faculty-card shadow-sm border-0 h-100 text-center p-3">
-            <img src="images/doha.png" class="rounded-circle mx-auto mt-3 faculty-img" alt="Dr. Rahat Hossain Faisal" width="120" height="120">
+            <img src="images/doha.png" class="rounded-circle mx-auto mt-3 faculty-img" alt="Dr. Rahat Hossain Faisal"
+              width="120" height="120">
 
             <div class="card-body">
               <h5 class="card-title fw-bold">Md Samsuddoha</h5>
               <p class="card-text text-muted mb-1">Assistant Professor</p>
               <p>
                 <i class="bi bi-telephone-fill text-primary"></i> +8801737-349075 <br>
-                <i class="bi bi-envelope-fill text-danger"></i> <a href="mailto:sams.csebu@gmail.com">sams.csebu@gmail.com</a><br>
-                <i class="bi bi-envelope-fill text-success"></i> <a href="mailto:msamsuddoha@bu.ac.bd">msamsuddoha@bu.ac.bd</a>
+                <i class="bi bi-envelope-fill text-danger"></i> <a
+                  href="mailto:sams.csebu@gmail.com">sams.csebu@gmail.com</a><br>
+                <i class="bi bi-envelope-fill text-success"></i> <a
+                  href="mailto:msamsuddoha@bu.ac.bd">msamsuddoha@bu.ac.bd</a>
               </p>
             </div>
           </div>
         </div>
-  
+
         <!-- Dr. Tania Islam -->
         <div class="col-md-6 col-lg-4">
           <div class="card faculty-card shadow-sm border-0 h-100 text-center p-3">
-            <img src="images/tania.png" class="rounded-circle mx-auto mt-3 faculty-img" alt="Dr. Rahat Hossain Faisal" width="120" height="120">
+            <img src="images/tania.png" class="rounded-circle mx-auto mt-3 faculty-img" alt="Dr. Rahat Hossain Faisal"
+              width="120" height="120">
 
             <div class="card-body">
               <h5 class="card-title fw-bold">Dr. Tania Islam</h5>
               <p class="card-text text-muted mb-1">Assistant Professor</p>
               <p>
                 <i class="bi bi-telephone-fill text-primary"></i> 01059505136 <br>
-                <i class="bi bi-envelope-fill text-danger"></i> <a href="mailto:tania.bd.09@gmail.com">tania.bd.09@gmail.com</a>
+                <i class="bi bi-envelope-fill text-danger"></i> <a
+                  href="mailto:tania.bd.09@gmail.com">tania.bd.09@gmail.com</a>
               </p>
             </div>
           </div>
         </div>
-  
+
         <!-- Md. Rashid Al Asif -->
         <div class="col-md-6 col-lg-4">
           <div class="card faculty-card shadow-sm border-0 h-100 text-center p-3">
-            <img src="images/asif.png" class="rounded-circle mx-auto mt-3 faculty-img" alt="Dr. Rahat Hossain Faisal" width="120" height="120">
+            <img src="images/asif.png" class="rounded-circle mx-auto mt-3 faculty-img" alt="Dr. Rahat Hossain Faisal"
+              width="120" height="120">
 
             <div class="card-body">
               <h5 class="card-title fw-bold">Md. Rashid Al Asif</h5>
               <p class="card-text text-muted mb-1">Assistant Professor</p>
               <p>
                 <i class="bi bi-telephone-fill text-primary"></i> 01734528367 <br>
-                <i class="bi bi-envelope-fill text-danger"></i> <a href="mailto:mraasif@bu.ac.bd">mraasif@bu.ac.bd</a><br>
-                <i class="bi bi-envelope-fill text-success"></i> <a href="mailto:rashid.al.asif@gmail.com">rashid.al.asif@gmail.com</a>
+                <i class="bi bi-envelope-fill text-danger"></i> <a
+                  href="mailto:mraasif@bu.ac.bd">mraasif@bu.ac.bd</a><br>
+                <i class="bi bi-envelope-fill text-success"></i> <a
+                  href="mailto:rashid.al.asif@gmail.com">rashid.al.asif@gmail.com</a>
               </p>
             </div>
           </div>
         </div>
-  
+
         <!-- Md Mahbub E Noor -->
         <div class="col-md-6 col-lg-4">
           <div class="card faculty-card shadow-sm border-0 h-100 text-center p-3">
-            <img src="images/mahbub.png" class="rounded-circle mx-auto mt-3 faculty-img" alt="Dr. Rahat Hossain Faisal" width="120" height="120">
+            <img src="images/mahbub.png" class="rounded-circle mx-auto mt-3 faculty-img" alt="Dr. Rahat Hossain Faisal"
+              width="120" height="120">
 
             <div class="card-body">
               <h5 class="card-title fw-bold">Md Mahbub E Noor</h5>
               <p class="card-text text-muted mb-1">Assistant Professor</p>
               <p>
                 <i class="bi bi-telephone-fill text-primary"></i> +8801734094560 <br>
-                <i class="bi bi-envelope-fill text-danger"></i> <a href="mailto:mahbub0601001@gmail.com">mahbub0601001@gmail.com</a>
+                <i class="bi bi-envelope-fill text-danger"></i> <a
+                  href="mailto:mahbub0601001@gmail.com">mahbub0601001@gmail.com</a>
               </p>
             </div>
           </div>
@@ -309,7 +346,7 @@
       </div>
     </div>
   </section>
-  
+
   <!-- Officers Section -->
   <section id="officers" class="py-5">
     <div class="container">
@@ -317,9 +354,9 @@
         <h2 class="fw-bold">Officers</h2>
         <p class="text-muted">Administrative staff of the Department of CSE, University of Barishal</p>
       </div>
-  
+
       <div class="row g-4">
-  
+
         <!-- Farjana Yesmin -->
         <div class="col-md-6 col-lg-4">
           <div class="card officer-card shadow-sm border-0 h-100 text-center p-3">
@@ -328,12 +365,13 @@
               <p class="card-text text-muted mb-1">Section Officer</p>
               <p>
                 <i class="bi bi-telephone-fill text-primary"></i> 01783917785 <br>
-                <i class="bi bi-envelope-fill text-danger"></i> <a href="mailto:yesminfarjana61@gmail.com">yesminfarjana61@gmail.com</a>
+                <i class="bi bi-envelope-fill text-danger"></i> <a
+                  href="mailto:yesminfarjana61@gmail.com">yesminfarjana61@gmail.com</a>
               </p>
             </div>
           </div>
         </div>
-  
+
         <!-- Abu Rayhan -->
         <div class="col-md-6 col-lg-4">
           <div class="card officer-card shadow-sm border-0 h-100 text-center p-3">
@@ -342,16 +380,17 @@
               <p class="card-text text-muted mb-1">Junior Instrument Engineer</p>
               <p>
                 <i class="bi bi-telephone-fill text-primary"></i> 01771451204 <br>
-                <i class="bi bi-envelope-fill text-danger"></i> <a href="mailto:abu83170@gmail.com">abu83170@gmail.com</a>
+                <i class="bi bi-envelope-fill text-danger"></i> <a
+                  href="mailto:abu83170@gmail.com">abu83170@gmail.com</a>
               </p>
             </div>
           </div>
         </div>
-  
+
       </div>
     </div>
   </section>
-  
+
 
   <!-- Footer -->
   <footer>
@@ -389,4 +428,5 @@
   </footer>
 
 </body>
+
 </html>
